@@ -1,0 +1,52 @@
+{
+	"n": 107,
+	"slug": "107-plus-que-parfait-what-happened-earlier",
+	"title": {
+		"en": "Plus-que-parfait: what happened earlier",
+		"ua": "Plus-que-parfait: що було раніше"
+	},
+	"short": {
+		"en": "The plus-que-parfait shows that one past action happened before another past action. It is made of avoir or être in the imparfait and a past participle: j’avais fini, elle était partie. For example: Quand je suis arrivé, le train était parti. The train left first, and my arrival came later. Without this tense the order of the two events would be unclear.",
+		"ua": "Plus-que-parfait (давноминулий час) показує, що одна минула дія відбулася раніше за іншу минулу. Він складається з avoir або être в imparfait та дієприкметника: «j’avais fini» (я вже закінчив), «elle était partie» (вона вже пішла). Наприклад: «Quand je suis arrivé, le train était parti» (коли я прийшов, поїзд уже поїхав). Спершу поїхав поїзд, а потім прийшов я. Без цього часу порядок подій був би неясним."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Stories often jump back in time: you explain why something happened or what had already been done. French marks this step back with a special tense, and НМТ texts test whether you see which event came first.",
+			"rules": "There are two moments in the past. The later one is usually in the passé composé or imparfait, the earlier one in the plus-que-parfait: Nina était fatiguée parce qu’elle avait couru. First she ran, then she was tired. The tense is a past of the past.",
+			"method": "Formula: avoir or être in the imparfait plus the past participle. With avoir: j’avais parlé, tu avais parlé, il avait parlé, nous avions parlé, vous aviez parlé, ils avaient parlé. With être: j’étais venu or venue, nous étions venus or venues. The choice of the auxiliary and the agreement rules are the same as in the passé composé: verbs of movement such as aller, venir, partir and reflexive verbs take être: elle s’était levée. Short words such as déjà, pas encore and jamais stand between the auxiliary and the participle: nous n’avions pas encore mangé. Useful signals: déjà (already), pas encore (not yet), la veille (the day before), avant (before).",
+			"example": "First find the two events in the sentence. Then decide which one happened first in real life, even if it is mentioned second. Give the earlier one the plus-que-parfait. Next choose avoir or être and make the participle agree if necessary. Finally check the meaning: compare Quand je suis entré, ils ont chanté (they started singing as I came in) with Quand je suis entré, ils avaient chanté (they had already finished singing). A quick test helps: if you can naturally add \"already\" or \"before that\", think of the plus-que-parfait.",
+			"mistakes": "Task: put the verb in the right form: Le soir, Léo ne pouvait pas ouvrir la porte parce qu’il (perdre) sa clé. Solution: losing the key happened before he stood at the door, so we need the plus-que-parfait. Perdre takes avoir: avait perdu. Answer: Le soir, Léo ne pouvait pas ouvrir la porte parce qu’il avait perdu sa clé. Try it: Quand nous sommes arrivés au stade, le match (commencer) déjà. (Answer: avait déjà commencé.)",
+			"practice": "If events follow each other in the order you tell them, the passé composé is enough: Je me suis levé et je suis sorti. Students often forget that être verbs need être here too: elle était allée, never elle avait allé. They also forget the agreement: les filles étaient parties. Ukrainian rarely uses a special form like «пішов був», usually words such as «уже» or the verb aspect, so you must notice the order yourself. Conditional sentences with si are not covered here.",
+			"related": "Passé composé with avoir or être (#96); Imparfait or passé composé (#101); Reported speech and the agreement of tenses (#166)"
+		},
+		"ua": {
+			"idea": "У розповідях часто повертаються назад у часі: пояснюють, чому щось сталося або що вже було зроблено. Французька позначає такий крок назад окремим часом, і в текстах НМТ треба бачити, яка подія була першою.",
+			"rules": "У минулому є два моменти. Пізніший зазвичай стоїть у passé composé або imparfait, а раніший у plus-que-parfait: «Nina était fatiguée parce qu’elle avait couru» (Ніна була втомлена, бо перед тим бігала). Спершу вона бігала, а потім була втомлена. Це минулий час щодо іншого минулого.",
+			"method": "Формула: avoir або être в imparfait плюс дієприкметник минулого часу. З avoir: «j’avais parlé», «tu avais parlé», «il avait parlé», «nous avions parlé», «vous aviez parlé», «ils avaient parlé». З être: «j’étais venu» або «venue», «nous étions venus» або «venues». Вибір допоміжного дієслова й узгодження такі самі, як у passé composé: дієслова руху (aller, venir, partir) та зворотні дієслова беруть être: «elle s’était levée» (вона вже встала). Короткі слова déjà, pas encore, jamais стоять між допоміжним дієсловом і дієприкметником: «nous n’avions pas encore mangé» (ми ще не їли). Корисні сигнали: déjà (уже), pas encore (ще не), la veille (напередодні), avant (раніше, перед).",
+			"example": "Спочатку знайдіть у реченні дві події. Потім визначте, яка з них відбулася раніше насправді, навіть якщо про неї сказано другою. Саме їй потрібен plus-que-parfait. Далі виберіть avoir чи être й за потреби узгодьте дієприкметник. Наприкінці перевірте зміст: «Quand je suis entré, ils ont chanté» (вони заспівали, коли я зайшов) і «Quand je suis entré, ils avaient chanté» (на той момент вони вже відспівали). Допомагає й переклад: якщо українською природно додати «перед тим» або «вже», це підказка на plus-que-parfait.",
+			"mistakes": "Завдання: поставте дієслово в потрібну форму: «Le soir, Léo ne pouvait pas ouvrir la porte parce qu’il (perdre) sa clé». Розв’язання: ключ загубився раніше, ніж Лео опинився біля дверей, тому потрібен plus-que-parfait. Perdre відмінюється з avoir: «avait perdu». Відповідь: «Le soir, Léo ne pouvait pas ouvrir la porte parce qu’il avait perdu sa clé» (увечері Лео не міг відчинити двері, бо загубив ключ). Спробуйте самі: «Quand nous sommes arrivés au stade, le match (commencer) déjà». (Відповідь: avait déjà commencé.)",
+			"practice": "Якщо події йдуть у тому порядку, в якому ви про них розповідаєте, досить passé composé: «Je me suis levé et je suis sorti» (я встав і вийшов). Учні часто забувають, що дієслова з être і тут беруть être: «elle était allée», а не «elle avait allé». Забувають і про узгодження: «les filles étaient parties». В українській особливу форму на зразок «пішов був» уживають рідко, зазвичай вистачає слова «уже» чи виду дієслова, тому порядок подій треба помітити самому. Умовні речення з si тут не розглядаються.",
+			"related": "Passé composé: avoir чи être (#96); Imparfait чи passé composé (#101); Непряма мова та узгодження часів (#166)"
+		}
+	}
+}

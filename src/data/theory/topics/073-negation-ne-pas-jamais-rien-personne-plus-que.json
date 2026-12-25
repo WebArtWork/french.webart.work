@@ -1,0 +1,52 @@
+{
+	"n": 73,
+	"slug": "073-negation-ne-pas-jamais-rien-personne-plus-que",
+	"title": {
+		"en": "Negation: ne... pas, jamais, rien, personne, plus, que",
+		"ua": "Заперечення: ne... pas, jamais, rien, personne, plus, que"
+	},
+	"short": {
+		"en": "French negation usually has two parts that stand around the verb: ne and pas. Je ne sais pas. Other words replace pas: ne... jamais (never), ne... rien (nothing), ne... personne (nobody), ne... plus (no longer), ne... que (only). Before a vowel ne becomes n’: Je n’ai rien vu (I saw nothing).",
+		"ua": "Французьке заперечення зазвичай має дві частини навколо дієслова: ne і pas. «Je ne sais pas» (я не знаю). Замість pas стоять інші слова: ne... jamais (ніколи не), ne... rien (нічого не), ne... personne (ніхто, нікого не), ne... plus (більше не), ne... que (лише). Перед голосним ne стає n’: «Je n’ai rien vu» (я нічого не бачив)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Almost every dialogue has a negation, and tests check where its parts stand. Ukrainian allows several negative words together: «я ніколи нікого не бачу». In French the second word takes the place of pas, so pas is not added.",
+			"rules": "The first part ne stands before the conjugated verb, and the second part stands after it. Together they make the sentence negative or limit it. In a compound tense the two parts surround the auxiliary avoir or être.",
+			"method": "Ne... pas: not. Ne... jamais: never. Ne... rien: nothing. Ne... personne: nobody. Ne... plus: no longer, no more. Ne... que: only (it limits, it is not a real negation). In the passé composé: Je n’ai pas compris; Il n’est jamais venu; Nous n’avons rien mangé. But personne and que stand after the participle: Je n’ai vu personne; Elle n’a lu que deux pages. Object pronouns stay before the verb inside the negation: Je ne le connais pas. Before an infinitive both parts come together: Ne pas toucher. As a subject: Personne ne répond; Rien ne marche. After negation un, une, du, des become de: J’ai un chien, je n’ai pas de chien. After être the article stays: Ce n’est pas un chien. After ne... que it also stays: Je ne bois que de l’eau.",
+			"example": "Find the meaning first: not, never, nothing, nobody, no longer or only. Choose the second word. Put ne before the verb (or the auxiliary) and the second word after it. Check the exceptions: personne and que come after the participle. Then check the articles: after pas, plus and jamais use de with a direct object, but not with le, la, les.",
+			"mistakes": "Task: make the sentence negative with the meaning «nobody»: «J’ai rencontré quelqu’un.» Solution: quelqu’un becomes personne. The tense is passé composé, so ne (n’) stands before ai, and personne after the participle: Je n’ai rencontré personne. Try it: «Il mange encore de la viande.» (no longer) (Answer: Il ne mange plus de viande.)",
+			"practice": "Do not add pas to jamais, rien, personne or plus: «Je ne sais pas rien» is wrong. In spoken French people often drop ne (Je sais pas), but in school and test writing ne is needed. Do not forget ne when the subject is personne or rien. Do not use ne... que as a simple negation: Je n’ai qu’un frère means I have only one brother. Two words can stand together when they are not pas: Il ne dit plus rien. The word sans and the expletive ne are not covered here.",
+			"related": "Articles: definite, indefinite, partitive (#4); Passé composé with avoir or être (#96); Object pronouns: le, la, les, lui, leur (#19)"
+		},
+		"ua": {
+			"idea": "Майже в кожному діалозі є заперечення, а в тестах перевіряють місце його частин. Українською можна сказати «я ніколи нікого не бачу». У французькій друге слово стає на місце pas, тому pas не додають.",
+			"rules": "Перша частина ne стоїть перед відмінюваним дієсловом, друга після нього. Разом вони заперечують речення або обмежують його. У складеному часі обидві частини охоплюють допоміжне дієслово avoir чи être.",
+			"method": "Ne... pas: не. Ne... jamais: ніколи не. Ne... rien: нічого не. Ne... personne: ніхто, нікого не. Ne... plus: більше не. Ne... que: лише (це обмеження, а не справжнє заперечення). У passé composé: «Je n’ai pas compris» (я не зрозумів), «Il n’est jamais venu» (він ніколи не приходив), «Nous n’avons rien mangé» (ми нічого не їли). Але personne та que стоять після дієприкметника: «Je n’ai vu personne» (я нікого не бачив), «Elle n’a lu que deux pages» (вона прочитала лише дві сторінки). Займенники-додатки лишаються перед дієсловом усередині заперечення: «Je ne le connais pas» (я його не знаю). Перед інфінітивом обидві частини йдуть разом: «Ne pas toucher» (не торкатися). Коли це підмет: «Personne ne répond» (ніхто не відповідає), «Rien ne marche» (ніщо не працює). Після заперечення un, une, du, des стають de: «J’ai un chien», але «je n’ai pas de chien». Після être артикль лишається: «Ce n’est pas un chien». Після ne... que також: «Je ne bois que de l’eau» (я п’ю лише воду).",
+			"example": "Спочатку визначте значення: «не», «ніколи», «нічого», «нікого», «більше не» чи «лише». Виберіть друге слово. Поставте ne перед дієсловом (або допоміжним), а друге слово після нього. Перевірте винятки: personne та que йдуть після дієприкметника. Потім перевірте артиклі: після pas, plus, jamais з прямим додатком потрібне de, але не з le, la, les.",
+			"mistakes": "Завдання: зробіть речення заперечним зі значенням «нікого»: «J’ai rencontré quelqu’un» (я когось зустрів). Розв’язання: quelqu’un замінюємо на personne. Це passé composé, тому n’ стоїть перед ai, а personne після дієприкметника: «Je n’ai rencontré personne». Спробуйте самі: «Il mange encore de la viande» (значення «більше не»). (Відповідь: Il ne mange plus de viande.)",
+			"practice": "Не додавайте pas до jamais, rien, personne чи plus: «Je ne sais pas rien» неправильно. У розмовній мові ne часто пропускають («Je sais pas»), але в шкільних і тестових текстах воно потрібне. Не забувайте ne, коли підметом є personne чи rien. Не плутайте ne... que із запереченням: «Je n’ai qu’un frère» означає «у мене лише один брат». Два заперечні слова можна поєднати, якщо серед них немає pas: «Il ne dit plus rien» (він більше нічого не каже). Прийменник sans і вставне ne тут не розглядаються.",
+			"related": "Артиклі: означений, неозначений, частковий (#4); Passé composé: avoir чи être (#96); Займенники-додатки: le, la, les, lui, leur (#19)"
+		}
+	}
+}

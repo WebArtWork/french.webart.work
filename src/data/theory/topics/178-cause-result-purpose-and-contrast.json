@@ -1,0 +1,52 @@
+{
+	"n": 178,
+	"slug": "178-cause-result-purpose-and-contrast",
+	"title": {
+		"en": "Cause, result, purpose and contrast",
+		"ua": "Причина, наслідок, мета, допуст"
+	},
+	"short": {
+		"en": "Linking words show how ideas are connected. Cause: parce que, puisque, grâce à, à cause de. Result: donc. Purpose: pour, afin de. Contrast: mais, pourtant, malgré, bien que. Some are followed by a sentence, others by a noun or an infinitive: Je reste à la maison parce qu’il pleut (because it is raining). Malgré la pluie, nous sortons (despite the rain, we go out).",
+		"ua": "Сполучні слова показують, як пов’язані думки. Причина: parce que, puisque, grâce à, à cause de. Наслідок: donc. Мета: pour, afin de. Протиставлення й допуст: mais, pourtant, malgré, bien que. Після одних стоїть речення, після інших іменник чи інфінітив: «Je reste à la maison parce qu’il pleut» (бо йде дощ). «Malgré la pluie, nous sortons» (попри дощ, ми виходимо)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Reading tasks often ask why something happened or ask you to choose the word that joins two parts of a text. One wrong connector changes the meaning completely, and each one also requires its own construction.",
+			"rules": "First decide the logical relation. La cause (cause) tells why. La conséquence (result) tells what follows. Le but (purpose) tells what someone wants to achieve. Contrast or concession shows that something happens although another fact speaks against it. Then check what follows the connector: a full sentence, a noun or an infinitive.",
+			"method": "Parce que and puisque take a sentence. Parce que answers pourquoi; puisque presents a reason already known to the listener: Puisque tu es là, aide-moi (since you are here, help me). Grâce à and à cause de take a noun or a pronoun: grâce à usually means a good result (thanks to), à cause de often a bad one (because of). They contract: grâce au sport, à cause des travaux. Donc (so) introduces a result. Pour and afin de take an infinitive when the subject is the same: Il économise afin de voyager. Pour also takes a noun. Mais means but, pourtant means yet or nevertheless. Malgré takes a noun: malgré le bruit. Bien que takes a sentence with the subjonctif: bien qu’il pleuve. The forms of the subjonctif belong to another lesson.",
+			"example": "Cover the gap and name the relation between the two parts: why, so what, what for or despite what. Then look right after the gap. A subject and a verb allow parce que or puisque; a noun allows grâce à, à cause de or malgré; an infinitive allows pour or afin de. Finally read the whole sentence again and check the meaning. You can also ask a question: an answer with because is a cause, and an answer with in order to is a purpose.",
+			"mistakes": "Task: choose: \"Nous avons raté le bus (grâce à / à cause de / malgré) la neige.\" Solution: the snow explains why we missed the bus, so it is a cause. The result is bad, and a noun follows. Grâce à is used for a good result, and malgré would mean that the snow did not prevent something. Answer: à cause de. Try it: \"Elle est malade, (pourtant / donc) elle reste au lit.\" (Answer: donc.)",
+			"practice": "Do not say à cause il pleut or malgré il pleut: before a sentence use parce que or bien que. Parce que joins parce and que, and before a vowel it becomes parce qu’il. Do not confuse pour with parce que: pour shows an aim, not a reason already existing. When the subjects differ, pour que is used with the subjonctif. Pourtant is not a synonym of donc: it shows that the second fact is unexpected.",
+			"related": "The present subjunctive: when it is needed (#135); Gérondif and participe présent (#154); Gapped texts: grammar and links (#267)"
+		},
+		"ua": {
+			"idea": "У завданнях на читання часто питають, чому щось сталося, або пропонують вибрати слово, яке поєднує дві частини тексту. Один хибний сполучник цілком міняє зміст, а кожен із них ще й вимагає своєї конструкції.",
+			"rules": "Спершу визначте логічний зв’язок. La cause (причина) пояснює чому. La conséquence (наслідок) показує, що з цього випливає. Le but (мета) називає, чого хочуть досягти. Протиставлення або допуст означає, що щось відбувається, хоча інший факт цьому заважає. Потім перевірте, що стоїть після сполучного слова: речення, іменник чи інфінітив.",
+			"method": "Після parce que і puisque стоїть речення. Parce que відповідає на pourquoi; puisque подає причину, вже відому слухачеві: «Puisque tu es là, aide-moi» (раз ти тут, допоможи мені). Після grâce à та à cause de стоїть іменник або займенник: grâce à зазвичай означає добрий наслідок (завдяки), à cause de часто поганий (через). Вони зливаються з артиклем: grâce au sport (завдяки спорту), à cause des travaux (через ремонтні роботи). Donc (тому, отже) вводить наслідок. Pour і afin de вимагають інфінітива, якщо підмет той самий: «Il économise afin de voyager» (він заощаджує, щоб подорожувати). Pour уживають і з іменником. Mais означає «але», pourtant означає «проте, все ж». Після malgré стоїть іменник: malgré le bruit (попри шум). Після bien que стоїть речення із subjonctif: bien qu’il pleuve (хоча йде дощ). Утворення subjonctif є темою іншого уроку.",
+			"example": "Закрийте пропуск і назвіть зв’язок між частинами: чому, отже, навіщо чи попри що. Далі подивіться, що стоїть праворуч. Підмет і дієслово дозволяють parce que або puisque; іменник дозволяє grâce à, à cause de чи malgré; інфінітив дозволяє pour або afin de. Наприкінці перечитайте речення й перевірте зміст. Зручно також замінити зв’язок українським запитанням: якщо відповідь починається з «тому що», це причина, а якщо з «щоб», це мета.",
+			"mistakes": "Завдання: виберіть: «Nous avons raté le bus (grâce à / à cause de / malgré) la neige» (ми пропустили автобус). Розв’язання: сніг пояснює, чому ми спізнилися, отже це причина. Наслідок поганий, далі стоїть іменник. Grâce à вживають для доброго наслідку, а malgré означало б, що сніг чомусь не завадив. Відповідь: à cause de. Спробуйте самі: «Elle est malade, (pourtant / donc) elle reste au lit» (вона хвора). (Відповідь: donc.)",
+			"practice": "Не кажіть «à cause il pleut» чи «malgré il pleut»: перед реченням уживайте parce que або bien que. Parce que пишуть двома словами, а перед голосним отримуємо parce qu’il. Не плутайте pour із parce que: pour показує мету, а не вже наявну причину. Якщо підмети різні, кажуть pour que із subjonctif. Pourtant не є синонімом donc: він показує, що другий факт неочікуваний. Українське «через» перекладають як à cause de, а «завдяки» як grâce à.",
+			"related": "Subjonctif présent: коли він потрібен (#135); Gérondif і participe présent (#154); Пропуски в тексті: граматика і зв’язок речень (#267)"
+		}
+	}
+}

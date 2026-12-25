@@ -1,0 +1,52 @@
+{
+	"n": 96,
+	"slug": "096-passe-compose-with-avoir-or-etre",
+	"title": {
+		"en": "Passé composé with avoir or être",
+		"ua": "Passé composé: avoir чи être"
+	},
+	"short": {
+		"en": "The passé composé tells what happened. It has two parts: the present of avoir or être and the past participle: J’ai mangé. Elle est partie. Most verbs take avoir. Être is used with verbs of movement or change such as aller, venir, naître, and with all reflexive verbs. With être the participle agrees with the subject.",
+		"ua": "Passé composé розповідає, що сталося. Він має дві частини: теперішній час avoir або être та дієприкметник: «J’ai mangé» (я поїв), «Elle est partie» (вона пішла). Більшість дієслів вживаються з avoir. Être беруть із дієсловами руху чи зміни стану, як-от aller, venir, naître, та з усіма зворотними. З être дієприкметник узгоджується з підметом."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "This is the usual past tense of speech and messages. Ukrainian needs one word, «я поїхала», but French needs a helper verb and a participle. The usual mistake is a wrong helper or a missing ending. Test tasks often hide the form in a message or a story about the weekend, so watch words such as hier, dimanche dernier or ce matin and notice who does the action.",
+			"rules": "The first part, the auxiliary (допоміжне дієслово), is avoir or être in the present and changes with the subject. The second part, the participe passé (дієприкметник минулого часу), carries the meaning. With être it behaves like an adjective and takes e for feminine and s for plural.",
+			"method": "Regular participles: -er gives -é (parler, parlé), -ir gives -i (finir, fini), -re often gives -u (attendre, attendu). Frequent irregular ones: avoir, eu; être, été; faire, fait; prendre, pris; mettre, mis; voir, vu; lire, lu; boire, bu; écrire, écrit; dire, dit; venir, venu; naître, né; mourir, mort; ouvrir, ouvert; pouvoir, pu; vouloir, voulu. With être: aller, venir, devenir, revenir, arriver, partir, entrer, sortir, monter, descendre, rentrer, retourner, rester, tomber, naître, mourir, passer (when it means to go by), and all reflexive verbs (se lever, se laver). Verbs such as marcher, courir, nager, voyager take avoir, although they show movement.",
+			"example": "Is the verb reflexive or in the être group? Take être, otherwise avoir. Form the participle. With être, look at the subject and add e, s or es: il est allé, elle est allée, ils sont allés, elles sont allées. Put negation around the helper: Elle n’est pas venue. With sortir, monter, descendre, rentrer, retourner and passer, check for a direct object: then take avoir: J’ai sorti le chien.",
+			"mistakes": "Task: put into the passé composé: «Les filles arrivent et elles prennent un taxi.» Solution: arriver belongs to the être group, the subject is feminine plural, so sont arrivées. Prendre takes avoir and has the participle pris, so ont pris. Answer: Les filles sont arrivées et elles ont pris un taxi. Try it: «Marie se lève et boit du thé.» (Answer: Marie s’est levée et a bu du thé.)",
+			"practice": "With avoir the participle does not agree with the subject: elles ont mangé. It agrees with a direct object that stands before the verb: la lettre que j’ai écrite (only an overview here). With reflexive verbs there is also no agreement when a direct object follows: Elle s’est lavé les mains. Do not write «je suis eu» or «j’ai allé». For être and avoir themselves the helper is avoir: j’ai été, j’ai eu. When to choose the imparfait is another lesson.",
+			"related": "Imparfait or passé composé (#101); Negation: ne... pas, jamais, rien, personne, plus, que (#73); Plus-que-parfait: what happened earlier (#107)"
+		},
+		"ua": {
+			"idea": "Це звичайний минулий час розмови й повідомлень. Українській досить одного слова «я поїхала», а французькій потрібні допоміжне дієслово та дієприкметник. Типова помилка: не те допоміжне дієслово або забуте закінчення. У завданнях НМТ правильну форму часто треба вибрати в листі чи розповіді про вихідні, тому звертайте увагу на слова «hier», «dimanche dernier», «ce matin» і на те, хто виконує дію.",
+			"rules": "Перша частина, допоміжне дієслово, є формою avoir чи être в теперішньому часі й змінюється за особами. Друга, participe passé (дієприкметник минулого часу), несе зміст. З être вона поводиться як прикметник: отримує e в жіночому роді та s у множині, подібно до українського «прийшов», «прийшла», «прийшли».",
+			"method": "Правильні дієприкметники: -er дає -é (parler, parlé), -ir дає -i (finir, fini), -re часто дає -u (attendre, attendu). Часті неправильні: avoir, eu; être, été; faire, fait; prendre, pris (взяти); mettre, mis (покласти); voir, vu; lire, lu; boire, bu; écrire, écrit; dire, dit; venir, venu; naître, né (народитися); mourir, mort (померти); ouvrir, ouvert; pouvoir, pu; vouloir, voulu. З être: aller, venir, devenir, revenir, arriver, partir, entrer, sortir, monter, descendre, rentrer, retourner, rester, tomber, naître, mourir, passer (у значенні «пройти повз») та всі зворотні дієслова (se lever, вставати; se laver, умиватися). Дієслова marcher, courir, nager, voyager беруть avoir, хоч і означають рух.",
+			"example": "Дієслово зворотне або з групи être? Тоді être, інакше avoir. Утворіть дієприкметник. З être подивіться на підмет і додайте e, s чи es: il est allé, elle est allée, ils sont allés, elles sont allées. Заперечення ставте навколо допоміжного: «Elle n’est pas venue» (вона не прийшла). Для sortir, monter, descendre, rentrer, retourner, passer перевірте, чи є прямий додаток: тоді беріть avoir: «J’ai sorti le chien» (я вивів собаку).",
+			"mistakes": "Завдання: поставте в passé composé: «Les filles arrivent et elles prennent un taxi» (дівчата приїжджають і беруть таксі). Розв’язання: arriver належить до групи être, підмет жіночого роду в множині, тому sont arrivées. Prendre бере avoir і має дієприкметник pris, тому ont pris. Відповідь: «Les filles sont arrivées et elles ont pris un taxi». Спробуйте самі: «Marie se lève et boit du thé». (Відповідь: Marie s’est levée et a bu du thé.)",
+			"practice": "З avoir дієприкметник не узгоджується з підметом: elles ont mangé. Він узгоджується з прямим додатком, що стоїть перед дієсловом: «la lettre que j’ai écrite» (тут це лише оглядово). Зі зворотним дієсловом теж немає узгодження, коли прямий додаток іде після: «Elle s’est lavé les mains» (вона помила руки). Не пишіть «j’ai allé». Самі être та avoir мають допоміжне avoir: j’ai été, j’ai eu. Коли вибрати imparfait, пояснює інша тема.",
+			"related": "Imparfait чи passé composé (#101); Заперечення: ne... pas, jamais, rien, personne, plus, que (#73); Plus-que-parfait: що було раніше (#107)"
+		}
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"n": 126,
+	"slug": "126-si-clauses-three-types-of-condition",
+	"title": {
+		"en": "Si clauses: three types of condition",
+		"ua": "Речення з si: три типи умови"
+	},
+	"short": {
+		"en": "Sentences with si (if) show what happens on a condition. There are three main types. A real condition: Si j’ai le temps, je viendrai. An imagined one now or in the future: Si j’avais le temps, je viendrais. A condition that did not happen in the past: Si j’avais eu le temps, je serais venu. Each type has its own pair of tenses, and the future never comes right after si.",
+		"ua": "Речення з si (якщо) показують, що відбувається за певної умови. Є три головні типи. Реальна умова: «Si j’ai le temps, je viendrai» (якщо матиму час, прийду). Уявна тепер чи в майбутньому: «Si j’avais le temps, je viendrais» (якби мав час, прийшов би). Нездійснена в минулому: «Si j’avais eu le temps, je serais venu» (якби був мав час, прийшов би). У кожного типу своя пара часів, а майбутній час одразу після si не стоїть."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Plans, dreams and regrets are all built with si. НМТ tasks often give one part of the sentence and ask you to complete the other, so you must know the tense pairs well.",
+			"rules": "The sentence has a condition (the si clause) and a result. The tense shows how real the situation is. Type 1 is possible, type 2 is unreal or unlikely now, type 3 belongs to the past and can no longer change. The parts can stand in either order, with a comma when the si clause comes first. The same content can fall into different types, depending on how the speaker sees it.",
+			"method": "Type 1: si plus présent, result in the présent, futur or impératif: Si tu as froid, prends ton pull. Type 2: si plus imparfait, result in the conditionnel présent: Si nous habitions à Odesa, nous irions à la mer. Type 3: si plus plus-que-parfait, result in the conditionnel passé: Si elle avait pris le bus, elle ne serait pas arrivée en retard. The conditionnel passé is avoir or être in the conditionnel plus a participle: j’aurais fait, je serais parti. Si becomes s’ before il and ils (s’il pleut) but not before elle or on.",
+			"example": "First look at the verb you already have. If it is after si, decide the type from its tense and give the matching tense to the result. If you have the result, work backwards: a futur points to présent after si, a conditionnel présent to imparfait, a conditionnel passé to plus-que-parfait. Check the auxiliary and the agreement in type 3. Meaning helps too: ask whether the situation is still possible, only imagined, or already over.",
+			"mistakes": "Task: complete: Si Marco (se lever) plus tôt, il n’aurait pas manqué le train. Solution: the result is aurait manqué, conditionnel passé, so the condition is type 3 and needs the plus-que-parfait. Se lever takes être: il s’était levé. Answer: Si Marco s’était levé plus tôt, il n’aurait pas manqué le train. Try it: Si j’(avoir) un chien, je le promènerais chaque jour. (Answer: avais.)",
+			"practice": "The classic mistake is a conditionnel or a future right after si: not si j’aurais, but si j’avais; not s’il viendra, but s’il vient. When si means whether in an indirect question, a future is allowed: Je ne sais pas s’il viendra. Types can also mix, for example a past condition with a present result: Si j’avais dormi cette nuit, je ne serais pas fatigué maintenant. It is enough to recognize such sentences.",
+			"related": "Conditionnel présent: politeness, advice, wishes (#122); Futur proche and futur simple (#114); Plus-que-parfait: what happened earlier (#107)"
+		},
+		"ua": {
+			"idea": "Плани, мрії та жалі будують за допомогою si. У завданнях НМТ часто дано одну частину речення, а другу треба доповнити, тому пари часів треба знати твердо.",
+			"rules": "У реченні є умова (частина з si) та наслідок. Час показує, наскільки ситуація реальна. Перший тип можливий, другий нереальний або малоймовірний тепер, третій належить минулому й уже не може змінитися. Частини можуть стояти в будь-якому порядку; якщо спочатку йде частина з si, після неї ставлять кому. Той самий зміст може потрапити в різні типи залежно від того, як на нього дивиться мовець.",
+			"method": "Тип 1: si плюс présent, наслідок у présent, futur або impératif: «Si tu as froid, prends ton pull» (якщо тобі холодно, візьми светр). Тип 2: si плюс imparfait, наслідок у conditionnel présent: «Si nous habitions à Odesa, nous irions à la mer» (якби ми жили в Одесі, ходили б на море). Тип 3: si плюс plus-que-parfait, наслідок у conditionnel passé: «Si elle avait pris le bus, elle ne serait pas arrivée en retard» (якби вона поїхала автобусом, не запізнилася б). Conditionnel passé: avoir або être в conditionnel плюс дієприкметник: «j’aurais fait», «je serais parti». Si перетворюється на s’ перед il та ils («s’il pleut»), але не перед elle чи on.",
+			"example": "Спершу подивіться на дієслово, яке вже є. Якщо воно після si, визначте тип за часом і поставте відповідний час у наслідку. Якщо дано наслідок, ідіть навпаки: futur вказує на présent після si, conditionnel présent на imparfait, conditionnel passé на plus-que-parfait. У третьому типі перевірте допоміжне дієслово та узгодження. Переклад теж підказує: «якщо» без «б» зазвичай відповідає першому типу, а «якби» другому або третьому.",
+			"mistakes": "Завдання: доповніть: «Si Marco (se lever) plus tôt, il n’aurait pas manqué le train». Розв’язання: у наслідку стоїть «aurait manqué», conditionnel passé, отже це третій тип і в умові потрібен plus-que-parfait. Se lever відмінюється з être: «il s’était levé». Відповідь: «Si Marco s’était levé plus tôt, il n’aurait pas manqué le train» (якби Марко встав раніше, не запізнився б на поїзд). Спробуйте самі: «Si j’(avoir) un chien, je le promènerais chaque jour». (Відповідь: avais.)",
+			"practice": "Класична помилка: conditionnel або майбутній час одразу після si. Правильно не «si j’aurais», а «si j’avais»; не «s’il viendra», а «s’il vient». Коли si означає «чи» в непрямому запитанні, майбутній час можливий: «Je ne sais pas s’il viendra» (не знаю, чи він прийде). Типи можуть і змішуватися, наприклад умова в минулому з наслідком тепер: «Si j’avais dormi cette nuit, je ne serais pas fatigué maintenant» (якби я вночі поспав, зараз не був би втомлений). Такі речення досить уміти розпізнавати.",
+			"related": "Conditionnel présent: ввічливість, порада, бажання (#122); Futur proche і futur simple (#114); Plus-que-parfait: що було раніше (#107)"
+		}
+	}
+}

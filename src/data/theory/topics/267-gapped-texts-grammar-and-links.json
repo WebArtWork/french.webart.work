@@ -1,0 +1,52 @@
+{
+	"n": 267,
+	"slug": "267-gapped-texts-grammar-and-links",
+	"title": {
+		"en": "Gapped texts: grammar and links",
+		"ua": "Пропуски в тексті: граматика і зв’язок речень"
+	},
+	"short": {
+		"en": "In a gapped text you fill holes with words, phrases or parts of sentences. The clues are around the gap: the grammar (who is the subject, which tense, which form), the word order and the link between sentences. In Je voulais sortir, ___ il pleuvait (I wanted to go out, but it was raining), only mais shows the contrast. Read the whole sentence and the next one before you choose.",
+		"ua": "У тексті з пропусками вставляють слова, словосполучення чи частини речень. Підказки є поруч: граматика (хто підмет, який час, яка форма), порядок слів і зв’язок між реченнями. У «Je voulais sortir, ___ il pleuvait» (я хотів вийти, але йшов дощ) протиставлення показує лише mais. Перш ніж вибирати, прочитайте все речення й наступне."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The НМТ tests reading and use of French, and a text with gaps joins both skills. When you write an e-mail to a French friend or read a story, the same links and forms help you to follow the thought.",
+			"rules": "A gap is never alone. Grammar narrows the choice: a plural subject needs a plural verb, a past story needs a past tense, a feminine noun needs a feminine adjective. Meaning then decides between forms that are all grammatical: the connector must show the real relation between the parts.",
+			"method": "Connectors: mais and pourtant (contrast), parce que, car and comme (cause), donc and alors (result), pour and pour que (purpose), bien que (although, with subjonctif), d’abord, ensuite, enfin (order). Relative words: qui (subject), que (object), où (place or time), dont (replaces de + noun). Word order: in ne... pas and ne... jamais the two parts surround the conjugated verb: Je ne sors jamais. Object pronouns stand before the verb: Je le vois. In the passé composé they stand before the helper: Je l’ai vu.",
+			"example": "1) Read the whole text first to see the story. 2) For each gap, ask what kind of word is missing: verb, pronoun, connector or a whole part. 3) Check the subject, tense and agreement. 4) Look at the relation between the two parts: cause, contrast, result or time. 5) Try the option and read the full sentence aloud in your head. 6) At the end read the text again with all your choices.",
+			"mistakes": "Task: \"Lucie est restée à la maison (1) ___ elle avait de la fièvre. (2) ___, elle a lu toute la journée.\" Options: (1) pour, parce qu’, mais; (2) Alors, Pourtant, Car. Solution: fever is the cause, so (1) is parce qu’. Staying at home led to reading, so (2) is Alors. Pourtant would suggest a contrast that is not there. Try it: \"Nous avons pris un parapluie ___ il pleuvait.\" (Answer: car or parce qu’.)",
+			"practice": "Students look only at the words next to the gap and miss the subject far away. They choose a connector by its Ukrainian translation and do not check the logic: «тому» can point to a result (donc) or, in «тому що», to a cause (parce que). Bien que needs the subjonctif, so bien qu’il est tard is wrong: say bien qu’il soit tard. Do not forget elision before a vowel: parce qu’il, lorsqu’elle. Choosing a heading or a notice needs a different strategy.",
+			"related": "Relative pronouns: qui, que, où, dont (#27); Cause, result, purpose and contrast (#178); Negation: ne... pas, jamais, rien, personne, plus, que (#73)"
+		},
+		"ua": {
+			"idea": "НМТ перевіряє читання та вживання мови, а текст із пропусками поєднує обидва вміння. Коли ви пишете листа французькому другові чи читаєте оповідання, ті самі зв’язки та форми допомагають стежити за думкою.",
+			"rules": "Пропуск ніколи не стоїть окремо. Граматика звужує вибір: підмет у множині вимагає дієслова в множині, розповідь про минуле вимагає минулого часу, іменник жіночого роду потребує прикметника жіночого роду. Далі вирішує зміст: серед граматично можливих слово-зв’язка має показувати справжнє відношення між частинами.",
+			"method": "Зв’язки: mais і pourtant (протиставлення), parce que, car та comme (причина), donc і alors (наслідок), pour і pour que (мета), bien que (хоча, з subjonctif), d’abord, ensuite, enfin (послідовність). Відносні слова: qui (підмет), que (додаток), où (місце чи час), dont (замінює de + іменник). Порядок слів: у ne... pas і ne... jamais дві частини оточують відмінюване дієслово: «Je ne sors jamais» (я ніколи не виходжу). Займенники-додатки стоять перед дієсловом: «Je le vois» (я його бачу). У passé composé вони стоять перед допоміжним дієсловом: «Je l’ai vu» (я його бачив).",
+			"example": "1) Спершу прочитайте весь текст, щоб зрозуміти розповідь. 2) Для кожного пропуску запитайте, чого бракує: дієслова, займенника, зв’язки чи цілої частини. 3) Перевірте підмет, час і узгодження. 4) Подивіться на відношення між двома частинами: причина, протиставлення, наслідок чи час. 5) Підставте варіант і подумки прочитайте все речення. 6) Наприкінці перечитайте текст з усіма вибраними словами.",
+			"mistakes": "Завдання: «Lucie est restée à la maison (1) ___ elle avait de la fièvre. (2) ___, elle a lu toute la journée». Варіанти: (1) pour, parce qu’, mais; (2) Alors, Pourtant, Car. Розв’язання: температура є причиною, тому в (1) parce qu’. Перебування вдома привело до читання, тому в (2) Alors. Pourtant натякало б на протиставлення, якого немає. Спробуйте самі: «Nous avons pris un parapluie ___ il pleuvait». (Відповідь: car або parce qu’.)",
+			"practice": "Учні дивляться лише на сусідні слова й пропускають підмет, який стоїть далеко. Вони вибирають зв’язку за українським перекладом і не перевіряють логіку: «тому» може вказувати на наслідок (donc), а «тому що» на причину (parce que). Bien que вимагає subjonctif, тому «bien qu’il est tard» неправильно, треба «bien qu’il soit tard». Не забувайте про елізію перед голосним: parce qu’il, lorsqu’elle. Добір заголовка чи оголошення потребує іншого способу.",
+			"related": "Відносні займенники: qui, que, où, dont (#27); Причина, наслідок, мета, допуст (#178); Заперечення: ne... pas, jamais, rien, personne, plus, que (#73)"
+		}
+	}
+}

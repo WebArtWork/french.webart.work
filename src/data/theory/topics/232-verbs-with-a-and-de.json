@@ -1,0 +1,52 @@
+{
+	"n": 232,
+	"slug": "232-verbs-with-a-and-de",
+	"title": {
+		"en": "Verbs with à and de",
+		"ua": "Дієслова з à та de"
+	},
+	"short": {
+		"en": "Many French verbs need the preposition à or de before a noun or an infinitive, and the choice does not follow Ukrainian. You say jouer au foot but jouer du piano, apprendre à nager but décider de partir. Some verbs take no preposition at all: Je veux dormir. J’attends le bus. Learn each verb together with its preposition, as one unit, with a short example of your own.",
+		"ua": "Багато французьких дієслів вимагають прийменника à або de перед іменником чи інфінітивом, і вибір не збігається з українською. Кажуть «jouer au foot» (грати у футбол), але «jouer du piano» (грати на піаніно), «apprendre à nager» (вчитися плавати), але «décider de partir» (вирішити поїхати). Деякі дієслова взагалі без прийменника: «Je veux dormir» (я хочу спати), «J’attends le bus» (я чекаю на автобус). Учіть кожне дієслово разом із прийменником."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian and French join words differently. In Ukrainian you wait «на автобус», but French says attendre le bus without a preposition. You phone someone in Ukrainian with a dative form, and French needs à: téléphoner à Marie. A wrong small word is a very frequent mistake in tasks on the use of French.",
+			"rules": "The verb decides which preposition follows it. After à and de comes either a noun or an infinitive: Je pense à mon examen. Il a décidé de partir. With the definite article, à and de merge with le and les: au, aux, du, des. So we say jouer au volley and parler du film, but jouer à la balle and parler de l’école.",
+			"method": "Verb + à + noun: jouer à (a game or sport), penser à (to think about), répondre à (to answer), téléphoner à (to phone), participer à (to take part in), s’intéresser à (to be interested in), ressembler à (to look like). Verb + de + noun: jouer de (an instrument), avoir besoin de (to need), avoir peur de (to be afraid of), se souvenir de (to remember), s’occuper de (to look after), parler de (to talk about). Verb + à + infinitive: apprendre à, commencer à, réussir à, aider quelqu’un à, inviter quelqu’un à. Verb + de + infinitive: décider de, essayer de, oublier de, arrêter de, finir de, refuser de, promettre de. No preposition before an infinitive: aimer, vouloir, pouvoir, devoir, savoir, espérer. No preposition before a noun: attendre, écouter, regarder, chercher.",
+			"example": "Find the verb that stands before the gap, not the Ukrainian translation of the whole sentence. Recall the verb with its preposition. Then look at what follows: a masculine or plural noun with an article needs the merged form, and a vowel turns de into d’. Verbs like demander often have two objects: demander à quelqu’un de faire quelque chose. In a pronoun answer, y usually replaces à + a thing and en replaces de + a thing: J’y pense. J’en ai besoin. For a person, keep the preposition and a stressed pronoun (je pense à lui, je parle d’elle) or use lui and leur with verbs such as téléphoner and répondre.",
+			"mistakes": "Task: fill the gaps: \"Mon cousin apprend ___ jouer ___ guitare.\" Solution: apprendre takes à before an infinitive, so the first gap is à. A guitar is an instrument, so jouer takes de, and before la it stays de la. Answer: Mon cousin apprend à jouer de la guitare. Try it: \"Nous avons essayé ___ répondre ___ professeur.\" (Answer: de; au.)",
+			"practice": "One verb can change its meaning with the preposition: penser à means to keep in mind, penser de asks for an opinion: Que penses-tu de ce film ? Jouer à is for games, jouer de is for instruments. Do not copy Ukrainian «чекати на» as attendre sur, and do not drop à in téléphoner à ma mère. Continuer can take both à and de. The full rules for y and en are a separate topic and are only outlined here.",
+			"related": "The pronouns en and y (#22); Object pronouns: le, la, les, lui, leur (#19); Articles: definite, indefinite, partitive (#4)"
+		},
+		"ua": {
+			"idea": "Українська та французька по-різному з’єднують слова. Українською чекають «на автобус», а французькою «attendre le bus» без прийменника. Українською телефонують «мамі», а французькою потрібен прийменник à: «téléphoner à maman». Неправильне маленьке слово є дуже частою помилкою в завданнях на вживання мови.",
+			"rules": "Саме дієслово визначає, який прийменник іде після нього. Після à чи de стоїть іменник або інфінітив: «Je pense à mon examen» (я думаю про свій іспит), «Il a décidé de partir» (він вирішив поїхати). З означеним артиклем à та de зливаються з le і les: au, aux, du, des. Тому кажуть «jouer au volley» (грати у волейбол) і «parler du film» (говорити про фільм), але «jouer à la balle» (гратися м’ячем) і «parler de l’école» (говорити про школу).",
+			"method": "Дієслово + à + іменник: jouer à (грати в гру), penser à (думати про), répondre à (відповідати на), téléphoner à (телефонувати), participer à (брати участь), s’intéresser à (цікавитися), ressembler à (бути схожим на). Дієслово + de + іменник: jouer de (грати на інструменті), avoir besoin de (потребувати), avoir peur de (боятися), se souvenir de (пам’ятати), s’occuper de (доглядати), parler de (говорити про). Дієслово + à + інфінітив: apprendre à (вчитися), commencer à (починати), réussir à (зуміти), aider quelqu’un à (допомагати), inviter quelqu’un à (запрошувати). Дієслово + de + інфінітив: décider de (вирішити), essayer de (спробувати), oublier de (забути), arrêter de (припинити), finir de (закінчити), refuser de (відмовитися), promettre de (пообіцяти). Без прийменника перед інфінітивом: aimer, vouloir, pouvoir, devoir, savoir, espérer. Без прийменника перед іменником: attendre, écouter, regarder, chercher.",
+			"example": "Знайдіть дієслово перед пропуском, а не перекладайте все речення українською. Пригадайте це дієслово разом із прийменником. Потім подивіться, що йде далі: іменник чоловічого роду або множини з артиклем потребує злитої форми, а перед голосним de перетворюється на d’. Деякі дієслова мають два додатки: «demander à quelqu’un de faire quelque chose» (просити когось щось зробити). У відповіді із займенником y зазвичай замінює à + річ, а en замінює de + річ: «J’y pense» (я про це думаю), «J’en ai besoin» (мені це потрібно). Щодо людини лишають прийменник і наголошений займенник («je pense à lui», «je parle d’elle») або беруть lui та leur із дієсловами на зразок téléphoner і répondre.",
+			"mistakes": "Завдання: заповніть пропуски: «Mon cousin apprend ___ jouer ___ guitare». Розв’язання: apprendre перед інфінітивом вимагає à, тому в першому пропуску à. Гітара є інструментом, тож jouer потребує de, а перед la форма лишається de la. Відповідь: «Mon cousin apprend à jouer de la guitare» (мій двоюрідний брат учиться грати на гітарі). Спробуйте самі: «Nous avons essayé ___ répondre ___ professeur». (Відповідь: de; au.)",
+			"practice": "Одне дієслово може змінювати значення залежно від прийменника: penser à означає мати на думці, а penser de запитує про думку: «Que penses-tu de ce film ?» (що ти думаєш про цей фільм?). Jouer à вживають для ігор, jouer de для інструментів. Не переносьте українське «чекати на» у форму «attendre sur» і не губіть à у «téléphoner à ma mère». Continuer може мати і à, і de. Повні правила y та en є окремою темою, тут їх подано лише оглядово.",
+			"related": "Займенники en і y (#22); Займенники-додатки: le, la, les, lui, leur (#19); Артиклі: означений, неозначений, частковий (#4)"
+		}
+	}
+}

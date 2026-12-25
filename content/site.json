@@ -1,0 +1,64 @@
+{
+	"name": "French",
+	"title": "French | Learn it, practise it, prove it",
+	"description": "French for Ukrainian school students and the НМТ exam: {theories} lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://french.webart.work",
+	"image": "/seo/cover.jpg",
+	"logo": "/logo.svg",
+	"foldAccents": true,
+	"pages": {
+		"/theory": {
+			"title": "French theories",
+			"description": "Explore all {theories} French theories across {topics} topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short French theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full French theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "French practice",
+			"description": "French questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "French climb",
+			"description": "French questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "French World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How French handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the French learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for French.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your French profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

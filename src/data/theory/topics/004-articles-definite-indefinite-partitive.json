@@ -1,0 +1,52 @@
+{
+	"n": 4,
+	"slug": "004-articles-definite-indefinite-partitive",
+	"title": {
+		"en": "Articles: definite, indefinite, partitive",
+		"ua": "Артиклі: означений, неозначений, частковий"
+	},
+	"short": {
+		"en": "A French noun almost always has a small word before it: an article. The definite article (le, la, l’, les) names a thing we know or a thing in general. The indefinite article (un, une, des) introduces one or several new things. The partitive article (du, de la, de l’) means some amount of something: Je mange du pain. After a negation and after words of quantity we usually say only de: pas de pain, beaucoup de pain.",
+		"ua": "Перед французьким іменником майже завжди стоїть службове слово: артикль. Означений артикль (le, la, l’, les) називає відомий предмет або предмет загалом. Неозначений (un, une, des) вводить новий предмет чи кілька предметів. Частковий (du, de la, de l’) означає якусь кількість речовини: «Je mange du pain» (я їм хліб). Після заперечення та слів кількості зазвичай лишається тільки de: «pas de pain», «beaucoup de pain»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian has no articles, so learners often leave them out. In French a noun without an article usually sounds wrong: not \"J’ai chien\", but \"J’ai un chien\". The article also shows the gender and number of the noun, which you often cannot hear in the noun itself.",
+			"rules": "The article answers the question \"which one and how much?\". The definite article points to something known: Le chien de Léa est noir. It also names a whole class: J’aime les chiens. The indefinite article introduces something new and countable: Je vois un chien. The partitive article shows an unnamed amount of something that we do not count one by one: Je bois de l’eau.",
+			"method": "Definite: le (masculine), la (feminine), les (plural). Before a vowel and a mute h, le and la become l’: l’arbre (m), l’école (f), l’hôtel (m). Indefinite: un (masculine), une (feminine), des (plural). Partitive: du (masculine), de la (feminine), de l’ (before a vowel). The prepositions à and de merge with le and les: à + le = au, à + les = aux, de + le = du, de + les = des. They do not merge with la and l’: à la gare, de l’hôtel. After a negation, un, une, des, du and de la usually become de or d’: Je n’ai pas de vélo. After words of quantity (beaucoup, un peu, trop, assez, un kilo, une bouteille) we also use de: beaucoup d’amis, un kilo de pommes.",
+			"example": "First find the gender and number of the noun. Then ask: is the thing already known or meant in general? Take le, la, l’ or les. Is it one new countable thing? Take un, une or des. Is it a part of a mass, such as bread, milk or luck? Take du, de la or de l’. Finally, check for a negation or a word of quantity: they change the article to de. After aimer, adorer, détester and préférer use the definite article.",
+			"mistakes": "Task: fill in the gaps: \"Au petit déjeuner, je prends ___ thé, mais je n’ai pas ___ sucre. J’adore ___ miel.\" Solution: thé is some amount of a drink, masculine, so du. After \"pas\" the article changes to de. After adorer we name honey in general, so le. Answer: du thé, de sucre, le miel. Try it: \"Il y a ___ eau dans la bouteille, mais il n’y a pas ___ jus.\" (Answer: de l’eau, de jus.)",
+			"practice": "With être the article does not change after a negation: Ce n’est pas un chat, ce n’est pas du lait. The definite article also stays: Je n’aime pas le café. Before a plural adjective that comes before the noun, careful French uses de instead of des: de belles fleurs. Do not say \"à le cinéma\" or \"de le parc\": say au cinéma and du parc. Do not say \"beaucoup des amis\" when you mean many friends in general: say beaucoup d’amis. Articles with names of countries are not covered here.",
+			"related": "The pronouns en and y (#22); Adjectives: gender, number and position (#37); Negation: ne... pas, jamais, rien, personne, plus, que (#73)"
+		},
+		"ua": {
+			"idea": "В українській артиклів немає, тому учні часто їх пропускають. Французькою іменник без артикля зазвичай звучить неправильно: не «J’ai chien», а «J’ai un chien» (у мене є собака). Артикль також показує рід і число іменника, яких у самому слові часто не чути.",
+			"rules": "Артикль відповідає на запитання «який саме і скільки?». Означений вказує на відоме: «Le chien de Léa est noir» (собака Леа чорний). Він називає і весь клас предметів: «J’aime les chiens» (я люблю собак). Неозначений вводить щось нове, що можна порахувати: «Je vois un chien» (я бачу якогось собаку). Частковий показує невизначену кількість того, що не рахують поштучно: «Je bois de l’eau» (я п’ю воду).",
+			"method": "Означений: le (чоловічий рід), la (жіночий), les (множина). Перед голосним і німим h le та la стають l’: l’arbre (m) (дерево), l’école (f) (школа), l’hôtel (m) (готель). Неозначений: un (чоловічий), une (жіночий), des (множина). Частковий: du (чоловічий), de la (жіночий), de l’ (перед голосним). Прийменники à та de зливаються з le і les: à + le = au, à + les = aux, de + le = du, de + les = des. З la та l’ вони не зливаються: à la gare (на вокзал), de l’hôtel (з готелю). Після заперечення un, une, des, du, de la зазвичай стають de або d’: «Je n’ai pas de vélo» (у мене немає велосипеда). Після слів кількості (beaucoup, un peu, trop, assez, un kilo, une bouteille) теж de: beaucoup d’amis (багато друзів), un kilo de pommes (кілограм яблук).",
+			"example": "Спершу визначте рід і число іменника. Потім запитайте: предмет уже відомий чи названий загалом? Тоді le, la, l’ або les. Це один новий предмет, який можна порахувати? Тоді un, une або des. Це частина маси, як-от хліб, молоко чи удача? Тоді du, de la або de l’. Наприкінці перевірте, чи є заперечення або слово кількості: вони міняють артикль на de. Після aimer, adorer, détester і préférer потрібен означений артикль.",
+			"mistakes": "Завдання: заповніть пропуски: «Au petit déjeuner, je prends ___ thé, mais je n’ai pas ___ sucre. J’adore ___ miel». Розв’язання: thé тут означає якусь кількість напою, чоловічий рід, тому du. Після «pas» артикль стає de. Після adorer мед названо загалом, тому le. Відповідь: du thé, de sucre, le miel (на сніданок я п’ю чай, але в мене немає цукру, я обожнюю мед). Спробуйте самі: «Il y a ___ eau dans la bouteille, mais il n’y a pas ___ jus». (Відповідь: de l’eau, de jus.)",
+			"practice": "Із дієсловом être артикль після заперечення не змінюється: «Ce n’est pas un chat» (це не кіт), «ce n’est pas du lait» (це не молоко). Означений артикль теж лишається: «Je n’aime pas le café». Перед прикметником у множині, що стоїть перед іменником, у правильній мові замість des вживають de: de belles fleurs (гарні квіти). Не кажіть «à le cinéma» чи «de le parc»: правильно au cinéma та du parc. Коли йдеться про багато друзів загалом, кажуть beaucoup d’amis, а не «beaucoup des amis». Артиклі з назвами країн тут не розглядаються.",
+			"related": "Займенники en і y (#22); Прикметник: рід, число та місце (#37); Заперечення: ne... pas, jamais, rien, personne, plus, que (#73)"
+		}
+	}
+}

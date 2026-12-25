@@ -1,0 +1,52 @@
+{
+	"n": 205,
+	"slug": "205-travel-and-transport",
+	"title": {
+		"en": "Travel and transport",
+		"ua": "Подорожі та транспорт"
+	},
+	"short": {
+		"en": "This topic helps you travel: buy a ticket, find the platform, change trains, book a room and ask the way. Un aller-retour pour Lyon, s’il vous plaît (a return ticket to Lyon, please). Le train a vingt minutes de retard (the train is twenty minutes late). In town people ask: Pour aller à la gare, s’il vous plaît ? (how do I get to the station?). A typical answer is: Allez tout droit, puis tournez à gauche.",
+		"ua": "Ця тема допомагає подорожувати: купити квиток, знайти платформу, пересісти, забронювати номер і спитати дорогу. «Un aller-retour pour Lyon, s’il vous plaît» (квиток до Ліона туди й назад, будь ласка). «Le train a vingt minutes de retard» (поїзд запізнюється на двадцять хвилин). У місті питають: «Pour aller à la gare, s’il vous plaît ?» (як дістатися вокзалу?). Типова відповідь: «Allez tout droit, puis tournez à gauche» (ідіть прямо, потім поверніть ліворуч)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Announcements, schedules, hotel notices and messages about trips are common in НМТ reading tasks. A traveler who misses one word, such as retard or correspondance, can end up in the wrong place. These words also help on a school trip to a French town.",
+			"rules": "A trip has stages: you plan and book, go to the station or airport, get on, change, get off, find your hotel and your way in town. For vehicles you are inside, French uses en: en train, en bus, en voiture, en métro. On foot is à pied and by bike is à vélo. The verbs monter and descendre take être in the passé composé when there is no direct object: Elle est montée dans le train.",
+			"method": "Tickets and station: le billet (ticket), l’aller simple (one-way ticket), l’aller-retour (return ticket), le guichet (ticket window), le quai (platform), le départ (departure), l’arrivée (arrival), le retard (delay), la correspondance (change of trains), rater le train (to miss the train). Hotel: réserver (to book), la chambre pour deux personnes (double room), la réception (front desk), la valise (suitcase), les bagages (baggage). In town: l’arrêt de bus (bus stop), la station de métro (metro station), le carrefour (crossroads), les feux (traffic lights), tourner (to turn), tout droit (straight on), à droite (to the right), à gauche (to the left). Learners often confuse tout droit (straight on) with à droite (to the right).",
+			"example": "First ask where the speaker is: at a ticket window, on a platform, in a train, at a hotel or in the street. Then look for the key facts: time, platform number, price, direction. In directions follow the order of d’abord, ensuite and puis. Read time words such as avant, après and jusqu’à carefully.",
+			"mistakes": "Task: read the announcement and answer. Le train pour Bordeaux partira du quai 5 et non du quai 2. What has changed: the time, the platform or the destination? Solution: only the number of the quai is different. Nothing new is said about the time or about Bordeaux. Answer: the platform. Try it: Il n’y a pas de train direct, il faut prendre une ___ à Tours (correspondance or valise). (Answer: correspondance.)",
+			"practice": "Say à pied, not en pied. Une station is for the metro, while la gare is for trains and un arrêt for a bus or tram. Rater or manquer le bus means to be too late for it. Le billet is a travel ticket or a banknote, and in the metro people often say le ticket. Attendre has no preposition: J’attends le train. Visiter is for places, while you say rendre visite à for people.",
+			"related": "Prepositions of place: à, en, dans, chez and countries (#61); Passé composé with avoir or être (#96); Time expressions: depuis, pendant, il y a, dans, en (#64)"
+		},
+		"ua": {
+			"idea": "Оголошення, розклади, інформація в готелі та повідомлення про поїздки часто трапляються в завданнях НМТ на читання. Пропустивши одне слово, наприклад retard (запізнення) чи correspondance (пересадка), мандрівник може опинитися не там. Ці слова стануть у пригоді й під час шкільної поїздки до французького міста. У таких текстах відповідь нерідко залежить від однієї цифри або одного прийменника, тому читати треба уважно.",
+			"rules": "Подорож має етапи: планування й бронювання, дорога на вокзал чи в аеропорт, посадка, пересадка, вихід, готель і шлях містом. Про транспорт, усередині якого їдуть, кажуть з en: en train, en bus, en voiture, en métro. Пішки буде à pied, а велосипедом à vélo. Дієслова monter (сідати) та descendre (виходити) без прямого додатка утворюють passé composé з être: «Elle est montée dans le train» (вона сіла в поїзд).",
+			"method": "Квитки й вокзал: le billet (квиток), l’aller simple (квиток в один бік), l’aller-retour (туди й назад), le guichet (каса), le quai (платформа), le départ (відправлення), l’arrivée (прибуття), le retard (запізнення), la correspondance (пересадка), rater le train (запізнитися на поїзд). Готель: réserver (бронювати), la chambre pour deux personnes (двомісний номер), la réception (рецепція), la valise (валіза), les bagages (багаж). У місті: l’arrêt de bus (зупинка), la station de métro (станція метро), le carrefour (перехрестя), les feux (світлофор), tourner (повертати), tout droit (прямо), à droite (праворуч), à gauche (ліворуч). Учні часто плутають tout droit (прямо) та à droite (праворуч).",
+			"example": "Спочатку визначте, де перебуває людина: біля каси, на платформі, у поїзді, в готелі чи на вулиці. Потім знайдіть головне: час, номер платформи, ціну, напрямок. У поясненні дороги стежте за словами d’abord, ensuite, puis (спочатку, далі, потім). Уважно читайте слова avant, après, jusqu’à (до того як, після, аж до).",
+			"mistakes": "Завдання: прочитайте оголошення й дайте відповідь. «Le train pour Bordeaux partira du quai 5 et non du quai 2». Що змінилося: час, платформа чи місце призначення? Розв’язання: інший лише номер платформи. Про новий час чи інше місто замість Бордо не сказано. Відповідь: платформа. Спробуйте самі: «Il n’y a pas de train direct, il faut prendre une ___ à Tours» (correspondance чи valise). (Відповідь: correspondance.)",
+			"practice": "Кажуть «à pied», а не «en pied». Une station буває в метро, la gare для поїздів, а un arrêt для автобуса чи трамвая. Rater або manquer le bus означає не встигнути на нього. Le billet це проїзний квиток або банкнота, а в метро часто кажуть le ticket. Attendre не потребує прийменника: «J’attends le train» (чекаю на поїзд), хоч українською є «на». Visiter вживають про місця, а про відвідини людей кажуть rendre visite à.",
+			"related": "Прийменники місця: à, en, dans, chez та назви країн (#61); Passé composé: avoir чи être (#96); Коли й скільки часу: depuis, pendant, il y a, dans, en (#64)"
+		}
+	}
+}

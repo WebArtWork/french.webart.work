@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "French",
+	"title": "French | Learn it, practise it, prove it",
+	"description": "French for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://french.webart.work",
+	"image": "https://french.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "French | Learn it, practise it, prove it",
+		"description": "French for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "French | Learn it, practise it, prove it",
+			"description": "French for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "French theories",
+			"description": "Explore all 30 French theories across 17 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short French theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full French theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "French practice",
+			"description": "French questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "French climb",
+			"description": "French questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "French World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How French handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the French learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for French.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your French profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/004-articles-definite-indefinite-partitive": {
+			"title": "Articles: definite, indefinite, partitive",
+			"description": "A French noun almost always has a small word before it: an article. The definite article (le, la, l’, les) names a thing we know or a thing in general. The indefinite article (un, ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/019-object-pronouns-le-la-les-lui-leur": {
+			"title": "Object pronouns: le, la, les, lui, leur",
+			"description": "An object pronoun replaces a noun so that you do not repeat it. Le, la and les replace a direct object, without a preposition: Je vois Paul. Je le vois. Lui and leur replace a pers",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/022-the-pronouns-en-and-y": {
+			"title": "The pronouns en and y",
+			"description": "En and y are short pronouns that stand before the verb. En replaces de plus a noun, and also a noun after a number or a word of quantity: Tu as des frères ? Oui, j’en ai deux. Y re",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/027-relative-pronouns-qui-que-ou-dont": {
+			"title": "Relative pronouns: qui, que, où, dont",
+			"description": "A relative pronoun joins two ideas about the same thing and starts a subordinate clause. Qui is the subject of that clause: la fille qui chante. Que is its direct object: la chanso",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-adjectives-gender-number-and-position": {
+			"title": "Adjectives: gender, number and position",
+			"description": "A French adjective agrees with its noun in gender and number. Usually the feminine adds e and the plural adds s: un petit chien, une petite maison, de petits chats. Some adjectives",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/040-comparing-plus-moins-aussi-meilleur-mieux": {
+			"title": "Comparing: plus, moins, aussi, meilleur, mieux",
+			"description": "To compare, French puts plus (more), moins (less) or aussi (as) before an adjective or adverb and que after it: Léa est plus grande que moi. The superlative adds le, la or les: le ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/061-prepositions-of-place-a-en-dans-chez-and-countries": {
+			"title": "Prepositions of place: à, en, dans, chez and countries",
+			"description": "Use à before a town: à Lviv. Before a feminine country, or one that begins with a vowel, use en: en France, en Iran. Before a masculine country use au, and before a plural one aux:",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/064-time-expressions-depuis-pendant-il-y-a-dans-en": {
+			"title": "Time expressions: depuis, pendant, il y a, dans, en",
+			"description": "Five words answer when and how long. Depuis: it began in the past and still goes on, with the present: J’habite ici depuis un an. Pendant: a length of time: J’ai dormi pendant deux",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/073-negation-ne-pas-jamais-rien-personne-plus-que": {
+			"title": "Negation: ne... pas, jamais, rien, personne, plus, que",
+			"description": "French negation usually has two parts that stand around the verb: ne and pas. Je ne sais pas. Other words replace pas: ne... jamais (never), ne... rien (nothing), ne... personne (n",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/096-passe-compose-with-avoir-or-etre": {
+			"title": "Passé composé with avoir or être",
+			"description": "The passé composé tells what happened. It has two parts: the present of avoir or être and the past participle: J’ai mangé. Elle est partie. Most verbs take avoir. Être is used with",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/101-imparfait-or-passe-compose": {
+			"title": "Imparfait or passé composé",
+			"description": "French has two main past tenses in a story, and they do different jobs. The imparfait paints the background: descriptions, habits and actions already in progress. The passé composé",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/107-plus-que-parfait-what-happened-earlier": {
+			"title": "Plus-que-parfait: what happened earlier",
+			"description": "The plus-que-parfait shows that one past action happened before another past action. It is made of avoir or être in the imparfait and a past participle: j’avais fini, elle était pa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/114-futur-proche-and-futur-simple": {
+			"title": "Futur proche and futur simple",
+			"description": "French talks about the future in two common ways. The futur proche uses aller in the present plus an infinitive: Je vais lire. The futur simple adds endings to the infinitive: Je l",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/122-conditionnel-present-politeness-advice-wishes": {
+			"title": "Conditionnel présent: politeness, advice, wishes",
+			"description": "The conditionnel présent makes a sentence softer: it helps to ask politely, give advice and speak about wishes. It takes the stem of the futur simple and the endings of the imparfa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/126-si-clauses-three-types-of-condition": {
+			"title": "Si clauses: three types of condition",
+			"description": "Sentences with si (if) show what happens on a condition. There are three main types. A real condition: Si j’ai le temps, je viendrai. An imagined one now or in the future: Si j’ava",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/135-the-present-subjunctive-when-it-is-needed": {
+			"title": "The present subjunctive: when it is needed",
+			"description": "The subjonctif présent is a verb form used after some expressions with que. It does not simply report a fact: it shows a necessity, a wish, a purpose or a concession. Typical signa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/145-the-passive-voice": {
+			"title": "The passive voice",
+			"description": "In the passive voice the subject does not act: it receives the action. French builds it with être and a past participle that agrees with the subject: La lettre est écrite par Paul ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/154-gerondif-and-participe-present": {
+			"title": "Gérondif and participe présent",
+			"description": "The participe présent is a verb form ending in -ant: chantant, faisant. With en it makes the gérondif, which tells what the subject does at the same time, how something is done or ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/166-reported-speech-and-the-agreement-of-tenses": {
+			"title": "Reported speech and the agreement of tenses",
+			"description": "Reported speech passes on someone’s words without quoting them: Léa dit qu’elle est fatiguée. If the introducing verb is in the past, the tenses usually move back: the présent beco",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/178-cause-result-purpose-and-contrast": {
+			"title": "Cause, result, purpose and contrast",
+			"description": "Linking words show how ideas are connected. Cause: parce que, puisque, grâce à, à cause de. Result: donc. Purpose: pour, afin de. Contrast: mais, pourtant, malgré, bien que. Some a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/192-people-character-family-relationships": {
+			"title": "People: character, family, relationships",
+			"description": "This topic helps you describe people: their character, their family and the way they get on. Mon frère est drôle mais un peu têtu (my brother is funny but a bit stubborn). Ma sœur ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/197-health-food-and-sport": {
+			"title": "Health, food and sport",
+			"description": "This topic is about staying healthy: food, sleep, sport and a visit to the doctor. Je mange des légumes à chaque repas (I eat vegetables at every meal). Je fais de la natation et j",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/200-school-education-and-work": {
+			"title": "School, education and work",
+			"description": "This topic covers lessons, exams and choosing a profession. Je suis en première au lycée (I am in the second-to-last year of upper secondary school). Je révise parce que je vais pa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/205-travel-and-transport": {
+			"title": "Travel and transport",
+			"description": "This topic helps you travel: buy a ticket, find the platform, change trains, book a room and ask the way. Un aller-retour pour Lyon, s’il vous plaît (a return ticket to Lyon, pleas",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/209-nature-and-the-environment": {
+			"title": "Nature and the environment",
+			"description": "This topic is about the weather, natural disasters and how to protect nature. Il fait beau (the weather is fine), il pleut (it is raining), il y a du vent (it is windy). A strong s",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/232-verbs-with-a-and-de": {
+			"title": "Verbs with à and de",
+			"description": "Many French verbs need the preposition à or de before a noun or an infinitive, and the choice does not follow Ukrainian. You say jouer au foot but jouer du piano, apprendre à nager",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/254-reading-for-the-main-idea-headings": {
+			"title": "Reading for the main idea: headings",
+			"description": "A heading names the main idea of the whole paragraph, not one detail of it. Read the paragraph to the end, say in a few words what it is about, and only then look at the headings. ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/257-scanning-matching-situations-to-notices": {
+			"title": "Scanning: matching situations to notices",
+			"description": "In this task you get people with wishes and several short notices. You do not translate every word: you look for conditions. Underline what each person needs: day, age, price, leve",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/259-reading-for-detail-multiple-choice": {
+			"title": "Reading for detail: multiple choice",
+			"description": "In this task you read a text and choose one answer for each question. The answer is in one place of the text, but in other words. Find that place, read the whole sentence and compa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/267-gapped-texts-grammar-and-links": {
+			"title": "Gapped texts: grammar and links",
+			"description": "In a gapped text you fill holes with words, phrases or parts of sentences. The clues are around the gap: the grammar (who is the subject, which tense, which form), the word order a",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

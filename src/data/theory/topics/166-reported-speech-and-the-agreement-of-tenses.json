@@ -1,0 +1,52 @@
+{
+	"n": 166,
+	"slug": "166-reported-speech-and-the-agreement-of-tenses",
+	"title": {
+		"en": "Reported speech and the agreement of tenses",
+		"ua": "Непряма мова та узгодження часів"
+	},
+	"short": {
+		"en": "Reported speech passes on someone’s words without quoting them: Léa dit qu’elle est fatiguée. If the introducing verb is in the past, the tenses usually move back: the présent becomes the imparfait, the passé composé becomes the plus-que-parfait, the futur simple becomes the conditionnel présent. Persons and time words change too. A yes or no question is introduced by si: Il m’a demandé si j’avais faim.",
+		"ua": "Непряма мова передає чиїсь слова без дослівного цитування: «Léa dit qu’elle est fatiguée» (Леа каже, що втомилася). Якщо дієслово, що вводить мову, стоїть у минулому, часи зазвичай зсуваються: présent стає imparfait, passé composé стає plus-que-parfait, futur simple стає conditionnel présent. Змінюються також особи та слова часу. Загальне запитання вводять через si: «Il m’a demandé si j’avais faim»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We constantly retell what a friend, a teacher or a notice said. Ukrainian keeps the tense of the original: «Він сказав, що хворий». French changes it after a past verb, and this is a frequent point in НМТ texts and tasks.",
+			"rules": "In le discours direct the exact words are given. In le discours indirect they become a subordinate clause after dire, répondre, expliquer or demander. If the main verb is in the present or future, the tense inside does not change: Il dit qu’il viendra. If the main verb is in the past (il a dit, il disait), French applies la concordance des temps (agreement of tenses): the events are seen from that past moment.",
+			"method": "Tense changes: présent to imparfait (Je suis prêt: il a dit qu’il était prêt); passé composé to plus-que-parfait (J’ai fini: qu’il avait fini); futur simple to conditionnel présent (Je viendrai: qu’il viendrait); futur proche: je vais partir becomes qu’il allait partir. The imparfait stays. Time words: aujourd’hui to ce jour-là, maintenant to à ce moment-là, hier to la veille, demain to le lendemain, la semaine prochaine to la semaine suivante. Questions: a yes or no question takes si (s’il, s’ils); qu’est-ce que becomes ce que; qu’est-ce qui becomes ce qui; où, quand, comment and pourquoi remain. A command is reported with de and the infinitive: Il m’a dit de rester, de ne pas crier.",
+			"example": "Look at the introducing verb first. If it is in the past, change in order: the connector (que, si, ce que or de), the persons (je, mon, tu), the tense and the time words. Finally use normal word order, without est-ce que, inversion or a question mark. For example, a girl’s words Je suis chez mon frère become Elle a dit qu’elle était chez son frère.",
+			"mistakes": "Task: Paul said \"Demain, je passerai chez toi.\" Report it with Paul a dit que. Solution: the main verb is past, so the futur simple becomes the conditionnel présent: passerait. Je becomes il, chez toi becomes chez moi if you are the listener, and demain becomes le lendemain. Answer: Paul a dit que le lendemain il passerait chez moi. Try it: she asked you \"Est-ce que tu aimes le théâtre ?\" Report it with Elle m’a demandé. (Answer: Elle m’a demandé si j’aimais le théâtre.)",
+			"practice": "Time words change only when the moment of retelling differs: on the same day demain can stay. A general truth may stay in the present: Il a expliqué que la Terre tourne autour du Soleil. After si meaning whether, a future or conditional form is possible: Je me demandais s’il viendrait. This is not the si of a condition. Typical mistakes are Il a demandé qu’est-ce que je fais and keeping inversion in an indirect question.",
+			"related": "Plus-que-parfait: what happened earlier (#107); Conditionnel présent: politeness, advice, wishes (#122); Imparfait or passé composé (#101)"
+		},
+		"ua": {
+			"idea": "Ми постійно переказуємо слова друга, вчителя чи оголошення. Українська зберігає час оригіналу: «Він сказав, що хворіє». Французька після дієслова в минулому час змінює, і це часто перевіряють у текстах та завданнях НМТ.",
+			"rules": "У le discours direct (прямій мові) слова подано дослівно. У le discours indirect (непрямій мові) вони стають підрядним реченням після dire, répondre, expliquer чи demander. Якщо головне дієслово в теперішньому або майбутньому, час усередині не змінюється: «Il dit qu’il viendra». Якщо воно в минулому (il a dit, il disait), діє la concordance des temps (узгодження часів): події показано з погляду того минулого моменту.",
+			"method": "Зміни часів: présent на imparfait («Je suis prêt»: il a dit qu’il était prêt); passé composé на plus-que-parfait («J’ai fini»: qu’il avait fini); futur simple на conditionnel présent («Je viendrai»: qu’il viendrait); futur proche: je vais partir стає qu’il allait partir. Imparfait не змінюється. Слова часу: aujourd’hui на ce jour-là (того дня), maintenant на à ce moment-là (тоді), hier на la veille (напередодні), demain на le lendemain (наступного дня), la semaine prochaine на la semaine suivante (наступного тижня). Запитання: загальне вводить si (s’il, s’ils); qu’est-ce que стає ce que; qu’est-ce qui стає ce qui; où, quand, comment, pourquoi залишаються. Наказ передають через de та інфінітив: «Il m’a dit de rester, de ne pas crier» (сказав залишитися, не кричати).",
+			"example": "Спершу подивіться на дієслово, що вводить мову. Якщо воно в минулому, змініть по черзі: сполучний засіб (que, si, ce que чи de), особи (je, mon, tu), час і слова часу. Наприкінці поставте звичайний порядок слів, без est-ce que, інверсії та знака запитання. Наприклад, «Je suis chez mon frère» у вустах вашої подруги перетворюється на «Elle a dit qu’elle était chez son frère».",
+			"mistakes": "Завдання: Поль сказав: «Demain, je passerai chez toi» (завтра я зайду до тебе). Перекажіть це, почавши з Paul a dit que. Розв’язання: головне дієслово в минулому, тому futur simple стає conditionnel présent: passerait. Je стає il, chez toi стає chez moi, якщо слухачем були ви, а demain стає le lendemain. Відповідь: «Paul a dit que le lendemain il passerait chez moi». Спробуйте самі: вас запитали «Est-ce que tu aimes le théâtre ?» Перекажіть, почавши з Elle m’a demandé. (Відповідь: Elle m’a demandé si j’aimais le théâtre.)",
+			"practice": "Слова часу змінюють лише тоді, коли момент переказу інший: того самого дня demain може залишитися. Загальна істина може лишитися в теперішньому: «Il a expliqué que la Terre tourne autour du Soleil». Після si у значенні «чи» можливі майбутній час або conditionnel: «Je me demandais s’il viendrait» (я думав, чи прийде він). Це не si умови. Типові помилки: «Il a demandé qu’est-ce que je fais» та інверсія в непрямому запитанні.",
+			"related": "Plus-que-parfait: що було раніше (#107); Conditionnel présent: ввічливість, порада, бажання (#122); Imparfait чи passé composé (#101)"
+		}
+	}
+}
