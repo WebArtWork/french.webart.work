@@ -1,74 +1,76 @@
 {
 	"_id": "",
-	"logo": "/logo.svg",
-	"name": "French",
-	"title": "French | Learn it, practise it, prove it",
-	"description": "French for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"logo": "/logo.png",
+	"name": "Французька мова",
+	"title": "Французька мова | Вивчайте й практикуйтеся",
+	"description": "Французька для школярів і підготовки до НМТ. У програмі 30 уроків з граматики, лексики й читання українською та англійською.",
 	"siteUrl": "https://french.webart.work",
-	"image": "https://french.webart.work/logo.svg",
+	"image": "https://french.webart.work/logo.png",
 	"defaultSeo": {
-		"title": "French | Learn it, practise it, prove it",
-		"description": "French for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"title": "Французька мова | Вивчайте й практикуйтеся",
+		"description": "Французька для школярів і підготовки до НМТ. У програмі 30 уроків з граматики, лексики й читання українською та англійською.",
 		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "French | Learn it, practise it, prove it",
-			"description": "French for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"title": "Французька мова | Вивчайте й практикуйтеся",
+			"description": "Французька для школярів і підготовки до НМТ. У програмі 30 уроків з граматики, лексики й читання українською та англійською.",
 			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "French theories",
-			"description": "Explore all 30 French theories across 17 topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з французької мови",
+			"description": "Читайте уроки з граматики, лексики й читання з короткими та докладними поясненнями.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short French theories",
-			"robots": "noindex, nofollow"
+			"title": "Короткі теорії з французької мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/full": {
-			"title": "Print full French theories",
-			"robots": "noindex, nofollow"
+			"title": "Повні теорії з французької мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/practice": {
-			"title": "French practice",
-			"description": "French questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з французької мови",
+			"description": "Виконуйте вправи з французької мови й одразу отримуйте результат.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "French climb",
-			"description": "French questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Відповідайте на запитання відповідно до вашого рейтингу й просувайтеся далі.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "French World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ французької мови",
+			"description": "Відвідуйте тематичні зали, читайте теорії та відповідайте на запитання.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How French handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як ми обробляємо дані облікового запису й навчального прогресу.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the French learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зв’яжіться з командою навчальної платформи.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for French.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії програмного забезпечення та подяки авторам.",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your French profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		},
 		"/theory/004-articles-definite-indefinite-partitive": {
 			"title": "Articles: definite, indefinite, partitive",
